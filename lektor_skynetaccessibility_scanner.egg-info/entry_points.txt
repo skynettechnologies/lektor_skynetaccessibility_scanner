@@ -1,0 +1,2 @@
+[lektor.plugins]
+skynetaccessibility-scanner = lektor_skynetaccessibility_scanner.plugin:SkynetAccessibilityPlugin

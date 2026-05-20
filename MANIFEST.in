@@ -1,0 +1,2 @@
+recursive-include lektor_skynetaccessibility_scanner/static *
+recursive-include lektor_skynetaccessibility_scanner/templates *

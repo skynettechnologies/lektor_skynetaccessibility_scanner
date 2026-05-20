@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=45.2", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lektor-skynetaccessibility-scanner"
+version = "1.0.0"
+description = "SkynetAccessibility Scanner – scan, monitor and fix website accessibility issues across WCAG 2.0/2.1/2.2, ADA, Section 508, EN 301 549, UK Equality Act, Australian DDA and Canada ACA."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Skynet Technologies USA LLC", email = "hello@skynettechnologies.com" }]
+requires-python = ">=3.8"
+dependencies = ["lektor"]
+keywords = [
+    "lektor",
+    "accessibility",
+    "wcag",
+    "ada",
+    "section508",
+    "a11y",
+    "scanner",
+    "compliance",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Framework :: Lektor",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://www.skynettechnologies.com/accessibility-scanning-and-monitoring"
+Documentation = "https://github.com/skynettechnologies/lektor-skynetaccessibility-scanner#readme"
+Repository = "https://github.com/skynettechnologies/lektor-skynetaccessibility-scanner"
+"Bug Tracker" = "https://www.skynettechnologies.com/report-accessibility-problem"
+"Free Trial" = "https://skynetaccessibilityscan.com/trial-subscription"
+
+[project.entry-points."lektor.plugins"]
+skynetaccessibility-scanner = "lektor_skynetaccessibility_scanner.plugin:SkynetAccessibilityPlugin"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lektor_skynetaccessibility_scanner*"]
+
+[tool.setuptools.package-data]
+"lektor_skynetaccessibility_scanner" = [
+    "static/**/*",
+    "templates/**/*",
+]
